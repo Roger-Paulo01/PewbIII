@@ -1,0 +1,12 @@
+package br.com.segundoprojeto.teste;
+
+public class TesteDois {
+
+	public static void main(String[] args) {
+		System.out.println("oi novamente");
+		
+		int idade = 26;
+		System.out.println(idade);
+	}
+
+}

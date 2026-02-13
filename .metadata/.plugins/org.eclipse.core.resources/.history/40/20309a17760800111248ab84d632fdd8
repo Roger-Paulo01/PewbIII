@@ -1,0 +1,16 @@
+package br.com.sextoprojeto.etec;
+
+import javax.swing.JOptionPane;
+
+public class Teste {
+
+	public static void main(String[] args) {
+		int idader = 40;
+		int idade = Integer.parseInt(JOptionPane.showInputDialog("digite sua idade"));
+		
+		int dif = idade - idader;
+		
+		System.out.println("a diferença é: " + dif);
+	}
+
+}
